@@ -165,7 +165,7 @@ services:
           memory: 512m
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     restart: unless-stopped
     logging: *logging
     command: ["redis-server", "--appendonly", "yes", "--maxmemory", "96mb", "--maxmemory-policy", "noeviction"]
