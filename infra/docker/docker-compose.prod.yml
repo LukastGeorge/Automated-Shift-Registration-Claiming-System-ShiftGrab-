@@ -256,7 +256,7 @@ services:
 
   # Catches e-mails until a real SMTP relay is configured (MAIL_HOST). Its web UI is not published.
   mailpit:
-    image: axllent/mailpit:v1.34.0
+    image: axllent/mailpit:v1.34.1
     restart: unless-stopped
     logging: *logging
     deploy:
